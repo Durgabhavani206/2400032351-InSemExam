@@ -4,7 +4,8 @@ function App() {
   return (
     <div className="container">
       <header>
-        <h1>Bhavani Punyamanthula</h1>
+        <h1>MY PORTFOLIO</h1>
+        <h2>Bhavani Punyamanthula</h2>
         <p>2nd Year CSE Student | AI & ML Enthusiast | Front-End Developer</p>
       </header>
 
