@@ -1,0 +1,111 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 50px 20px 30px 20px;
+  background-color: lightseagreen;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  transition: background-color 0.3s ease;
+}
+
+/* Header hover effect */
+header:hover {
+  background-color: lightpink;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Title hover effect */
+header h1:hover {
+  color: #ffeb3b;
+  transform: scale(1.05);
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+/* Sections */
+section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: lightcyan;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Section hover effect */
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px lightskyblue;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: lightgreen;
+}
+
+/* Project list */
+.project-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  flex: 1 1 calc(33% - 20px);
+  background-color: lightseagreen;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Project card hover effect */
+.project-card:hover {
+  background-color: lightpink;
+  color: white;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 20px white;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .project-card {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  .project-card {
+    flex: 1 1 100%;
+  }
+}
